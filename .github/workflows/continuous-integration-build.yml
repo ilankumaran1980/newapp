@@ -19,5 +19,6 @@ jobs:
         with:
           java-version: 11
           distribution: temurin
-      - name: Build with Maven
+      - name: Build and Test
         run: mvn clean verify
+        working-directory: complete
